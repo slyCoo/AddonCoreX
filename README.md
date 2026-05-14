@@ -1,0 +1,2 @@
+# AddonCoreX
+Minecraft bedrock addon 
